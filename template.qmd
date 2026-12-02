@@ -1,0 +1,16 @@
+---
+format: certificate-typst
+certificate-type: completion   # completion or attendance
+program: Introduction to data visualization
+assessed: true                 # required: true or false
+date: today                    # shown as "Date Issued"
+recipients:
+  - Marie Curie
+  - Ada Lovelace
+  - Florence Nightingale
+# recipients-file: participants.csv  # CSV with a `name` column
+signatory:
+  name: Professor Dianne Cook
+  title: Program Leader
+  affiliation: Monash University
+---
