@@ -24,26 +24,33 @@ fs::file_move("template.pdf", "examples/template.pdf")
 
 # Monash Certificate Format Template
 
-This is a Quarto template for Typst that creates Monash University certificates of completion or attendance for professional development education (PDE) programs.
-It follows the Monash Enterprise Education [digital credentials](https://www.monash.edu/learning-teaching/enterprise-education/digital-credentials) sample certificate and the certification rules in the [Professional Development Education Procedure](https://publicpolicydms.monash.edu/Monash/documents/1935782).
-
+This is a Quarto template that assists you in creating Monash University certificates of completion or attendance for professional development education (PDE) programs.
+It uses Typst (`certificate-typst`), and follows the Monash Enterprise Education [digital credentials](https://www.monash.edu/learning-teaching/enterprise-education/digital-credentials) sample certificate and the [Professional Development Education Procedure](https://publicpolicydms.monash.edu/Monash/documents/1935782).
 One render produces one page per recipient.
 
 ## Creating a new certificate
+
+You can use this as a template to create a certificate.
+To do this, use the following command:
 
 ```bash
 quarto use template quarto-monash/certificate
 ```
 
-This will install the extension and create an example qmd file that you can use as a starting place.
+This will install the extension and create an example qmd file that you can use as a starting place for your certificate.
 
 ## Installation for existing document
 
-From the quarto project or document directory, run:
+You may also use this format with an existing Quarto project or document.
+From the quarto project or document directory, run the following command to install this format:
 
 ```bash
 quarto install extension quarto-monash/certificate
 ```
+
+## Example
+
+[![](examples/template.png)](examples/template.pdf)
 
 ## Options
 
@@ -78,16 +85,6 @@ Any text in the body of the document appears below the program name, e.g. the pr
 Recipients can be given in `recipients`, in `recipients-file`, or both.
 In the CSV file, names are taken from the `name` column (or the first column if there is no `name` column).
 
-## Monash rules
-
-Section 6.3 of the Professional Development Education Procedure says a certificate must state whether the program was assessed, may be signed by the PDE program leader or the dean (or delegate), and must not include the Monash coat of arms or seal or refer to the Council or the Vice-Chancellor.
-The format enforces what it can:
-
-- rendering fails unless `assessed` is set to `true` or `false`;
-- rendering fails if the signatory, wording, program or body refers to the Council or the Vice-Chancellor (Deputy and Pro Vice-Chancellors are allowed);
-- the signatory defaults to the program leader;
-- only the Monash logo is used, never the coat of arms or seal.
-
 ## One PDF per recipient
 
 Each page has a PDF bookmark with the recipient's name.
@@ -96,7 +93,3 @@ To split the combined PDF into one file per recipient (requires the R packages p
 ```bash
 Rscript split-certificates.R template.pdf certificates
 ```
-
-## Example
-
-[![](examples/template.png)](examples/template.pdf)
