@@ -5,4 +5,5 @@ examples
 *.Rproj
 README.qmd
 split-certificates.R
+clean-signature.R
 tasks

@@ -74,6 +74,24 @@ Recipients can be given in `recipients`, in `recipients-file`, or both.
 In the CSV file, names are taken from the `name` column (or the first
 column if there is no `name` column).
 
+## Signature
+
+The signature image is shown 14mm high above the signatory’s name. A
+transparent PNG or an SVG works best; a clean scan on white paper is
+also fine, as the page behind it is white. A phone photo or a grey scan
+will show its background as a box, so clean it first (requires the R
+package magick):
+
+``` bash
+Rscript clean-signature.R signature.jpg    # writes signature-clean.png
+```
+
+This evens out the lighting, makes the paper transparent, gives the ink
+a single solid colour and crops to the signature. Add a third argument
+to choose the ink colour,
+e.g. `Rscript clean-signature.R signature.jpg signature-clean.png black`.
+Check the result before using it.
+
 ## One PDF per recipient
 
 Each page has a PDF bookmark with the recipient’s name. To split the
