@@ -55,7 +55,7 @@ signatory:                      # the PDE program leader
   name: Professor Dianne Cook
   title: Program Leader         # default
   affiliation: Monash University  # default
-  signature: signature.png      # optional image
+  signature: signature.png      # optional image (PNG, JPG or SVG)
 m-device: photo.jpg             # optional photo, cut into the "M" device
 partner-logos: [partner.png]    # optional
 wording:                        # optional overrides of the template text

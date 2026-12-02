@@ -13,4 +13,5 @@ signatory:
   name: Professor Dianne Cook
   title: Program Leader
   affiliation: Monash University
+  # signature: signature.png    # optional; see clean-signature.R
 ---
